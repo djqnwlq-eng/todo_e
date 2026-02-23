@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <h1>오늘 할일</h1>
+          <p>할일을 정리하고 하루를 관리하세요</p>
+        </div>
+        <button id="pinBtn" class="pin-btn" title="사이드에 고정">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 17v5"/><path d="M9 11V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v7"/>
+            <path d="M5 11h14l-1.5 6h-11Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="today">오늘 할일</button>
+      <button class="tab" data-tab="upcoming">앞으로 할일</button>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="todoInput" placeholder="할일을 입력하세요..." />
+      <button id="addBtn" class="add-btn" title="추가">+</button>
+    </div>
+
+    <div id="todoList" class="todo-list"></div>
+
+    <div id="emptyState" class="empty-state" style="display:none;">
+      <div class="emoji">✨</div>
+      <p>할일이 없습니다<br>새로운 할일을 추가해보세요!</p>
+    </div>
+
+    <div class="footer">
+      <span><span id="remainCount" class="count">0</span>개 남음</span>
+      <button id="clearBtn" class="clear-btn">완료 항목 삭제</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
